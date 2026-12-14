@@ -1,8 +1,12 @@
 # FPGA Modal Synthesizer
 
+🏆 **National Third Prize** · FPGA Innovation Design Track, 2026 National Collegiate Embedded Chip and System Design Competition
+
 [中文](README.md) · [Build guide](docs/build.md) · [Design documents](docs/README.md) · [Known issues](docs/bugs.md)
 
 A pressure pad or MIDI note starts a bank of resonators on a **Gowin Tang Mega 138K Pro**. SystemVerilog computes each audio sample on the FPGA. The LCD shows the waveform, FFT spectrum and polar view as you play.
+
+Built for [Gowin’s second challenge](https://www.gowinsemi.com.cn/university/match2026), the instrument uses a 4×4 pressure pad grid to control pitch and dynamics.
 
 **16 voices · 12 selectable presets · 358 pitched notes and drum entries · 50 MHz core**
 

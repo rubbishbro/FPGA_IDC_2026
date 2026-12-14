@@ -1,8 +1,10 @@
 # FPGA 模态合成电子乐器
 
+🏆 **全国三等奖** · 2026 年全国大学生嵌入式芯片与系统设计竞赛 · FPGA 创新设计赛道
+
 [English](README.en.md) · [上板与仿真](docs/build.md) · [MIDI 编辑器](docs/web采样演奏.md) · [设计文档](docs/README.md) · [验收记录](docs/status.md)
 
-按下压力垫或发来一个 MIDI 音符，Tang Mega 138K Pro 上的 SystemVerilog 电路就开始逐采样计算振动、衰减和混响。你可以在 LCD 上同时观察声音的波形和频谱。
+这件乐器为[高云赛题二](https://www.gowinsemi.com.cn/university/match2026)而设计。按下 4×4 压力垫上的不同位置选音，改变按压力度控制强弱，也可以用 MIDI 演奏。Tang Mega 138K Pro 上的 SystemVerilog 电路逐采样计算振动、衰减和混响，LCD 同步显示波形和频谱。
 
 **16 声部复音 · 12 个音色预设 · 358 个音高与鼓件资源 · 50 MHz 核心时钟**
 
