@@ -8,13 +8,9 @@
 
 **16 声部复音 · 12 个音色预设 · 358 个音高与鼓件资源 · 50 MHz 核心时钟**
 
-[试听长笛连奏（19 秒）](https://raw.githubusercontent.com/rubbishbro/FPGA_IDC_2026/main/docs/media/flute-legato.mp3)　|　[对比两种钢琴合成算法（11 秒）](https://raw.githubusercontent.com/rubbishbro/FPGA_IDC_2026/main/docs/media/piano-ab.mp3)
+[![双手演奏压力垫，左侧 LCD 实时显示吉他波形。点击观看有声实机演示](docs/media/live-demo.gif)](https://raw.githubusercontent.com/rubbishbro/FPGA_IDC_2026/main/docs/media/live-demo.mp4)
 
-两段音频都由离线模型生成。钢琴片段先播放 ENG0 矩阵参考，再播放 ENG1 定点递推，间隔 1 秒。长笛采用实验性连奏预设。[查看参数与复现步骤](docs/media/README.md)
-
-![MIDI Studio 正在电脑上播放巴赫《第二勃兰登堡协奏曲》示例，左侧是轨道，右侧是音高与力度](docs/media/midi-studio.png)
-
-*上图为电脑采样试听。九轨合奏使用本地录音。板端演奏时，16 个声部共享当前选中的音色。*
+**[▶ 实机演奏 · 29 秒原声](https://raw.githubusercontent.com/rubbishbro/FPGA_IDC_2026/main/docs/media/live-demo.mp4)**　前 8 秒用自定义键位弹奏吉他旋律，随后切换长笛、小号、弦乐和鼓组。左侧 LCD 从时域波形切换到频谱。
 
 ## 没有开发板也能试
 
@@ -32,6 +28,16 @@ npm --prefix web/midi-editor run dev
 3. 等待 87 段录音加载完成，试试将小号轨道独奏，再取消独奏听合奏。按 Esc 清音。
 
 转换成功时终端会显示 `393 recorded pitches`。想连接开发板，先读[构建与联机步骤](docs/build.md)，再配置[压力垫键位](docs/web采样演奏.md#自定义压力垫键位)。
+
+![MIDI Studio 正在电脑上播放巴赫《第二勃兰登堡协奏曲》示例，左侧是轨道，右侧是音高与力度](docs/media/midi-studio.png)
+
+*上图为电脑采样试听。九轨合奏使用本地录音。板端演奏时，16 个声部共享当前选中的音色。*
+
+## 合成模型试听
+
+[试听长笛连奏（19 秒）](https://raw.githubusercontent.com/rubbishbro/FPGA_IDC_2026/main/docs/media/flute-legato.mp3)　|　[对比两种钢琴合成算法（11 秒）](https://raw.githubusercontent.com/rubbishbro/FPGA_IDC_2026/main/docs/media/piano-ab.mp3)
+
+两段音频都由离线模型生成。钢琴片段先播放 ENG0 矩阵参考，再播放 ENG1 定点递推，间隔 1 秒。长笛采用实验性连奏预设。[查看参数与复现步骤](docs/media/README.md)
 
 ## 一个音符怎样变成声音
 

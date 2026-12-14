@@ -1,5 +1,16 @@
 # 试听与素材来源
 
+## 实机演奏
+
+[播放 29 秒演奏视频](https://raw.githubusercontent.com/rubbishbro/FPGA_IDC_2026/main/docs/media/live-demo.mp4) · [下载 MP4](live-demo.mp4)
+
+- **00:00–00:08**　使用自定义键位在 4×4 压力垫上弹奏吉他旋律，左侧 LCD 显示时域波形。
+- **00:08–00:29**　依次试听长笛、小号、大提琴、小提琴、双簧管、鼓组和班卓琴，观察各音色的频谱。
+
+选自团队参赛视频的 01:02.15–01:09.87 和 01:14.87–01:36.32。保留拍摄原声，切点处做短淡入淡出。首页动图为第一段的静音预览。
+
+## 离线模型试听
+
 | 片段 | 如何聆听 | 对应实现 |
 | --- | --- | --- |
 | [长笛连奏](flute-legato.mp3) | 留意相邻音之间的重叠和起音弯音。示例涵盖 D4 到 E5 之间的八个指定音高。 | [实验预设](../../python_monotor/modal_sim/presets/flute_soft_legato_v1/README.md) · [原始 WAV](../../python_monotor/results/presets/flute_soft_legato_v1/reference.wav) |

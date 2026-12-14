@@ -10,13 +10,9 @@ Built for [Gowin’s second challenge](https://www.gowinsemi.com.cn/university/m
 
 **16 voices · 12 selectable presets · 358 pitched notes and drum entries · 50 MHz core**
 
-[Listen to the flute phrase (19 s)](https://raw.githubusercontent.com/rubbishbro/FPGA_IDC_2026/main/docs/media/flute-legato.mp3) · [Compare two piano engines (11 s)](https://raw.githubusercontent.com/rubbishbro/FPGA_IDC_2026/main/docs/media/piano-ab.mp3)
+[![Playing the 4×4 pressure pads with a live waveform on the LCD. Open the video for sound.](docs/media/live-demo.gif)](https://raw.githubusercontent.com/rubbishbro/FPGA_IDC_2026/main/docs/media/live-demo.mp4)
 
-Both clips are offline model renders. The piano plays MIDI note 70 twice, first with the ENG0 matrix reference and then with the ENG1 fixed-point recurrence. The flute uses an experimental eight-note preset. [Audio sources and reproduction](docs/media/README.md)
-
-![MIDI Studio playing the nine-track Brandenburg Concerto No. 2 example locally](docs/media/midi-studio.png)
-
-*The browser plays local instrument samples for this nine-track demo. The FPGA shares one selected preset across 16 voices.*
+**[▶ Watch the hardware demo with sound · 29 s](https://raw.githubusercontent.com/rubbishbro/FPGA_IDC_2026/main/docs/media/live-demo.mp4)** — The first eight seconds show a guitar phrase on a custom pad layout. Listen for the switch to flute, trumpet, strings and drums as the LCD changes from waveform to spectrum.
 
 ## Try it without hardware
 
@@ -30,6 +26,16 @@ npm --prefix web/midi-editor run dev
 ```
 
 Open <http://127.0.0.1:5173/> in Chrome or Edge. Leave the output on **电脑乐器采样** (local samples), expand **轨道** (tracks) on the left, choose **加载巴赫合奏示例** (load Bach ensemble) and press Space. The demo loads 87 of the 393 locally generated samples. Press Esc to stop all notes.
+
+![MIDI Studio playing the nine-track Brandenburg Concerto No. 2 example locally](docs/media/midi-studio.png)
+
+*The browser plays local instrument samples for this nine-track demo. The FPGA shares one selected preset across 16 voices.*
+
+## Listen to the offline models
+
+[Listen to the flute phrase (19 s)](https://raw.githubusercontent.com/rubbishbro/FPGA_IDC_2026/main/docs/media/flute-legato.mp3) · [Compare two piano engines (11 s)](https://raw.githubusercontent.com/rubbishbro/FPGA_IDC_2026/main/docs/media/piano-ab.mp3)
+
+Both clips are offline model renders. The piano plays MIDI note 70 twice, first with the ENG0 matrix reference and then with the ENG1 fixed-point recurrence. The flute uses an experimental eight-note preset. [Audio sources and reproduction](docs/media/README.md)
 
 ## Inside the instrument
 
