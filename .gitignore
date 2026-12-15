@@ -110,3 +110,6 @@ python_monotor/results/sim/eng1/final_excitation_width/source_snapshot/
 /.agents/
 /.aws/
 /.codex/
+
+# Keep unpacked recordings, not redundant source archives.
+/music_resources/compress_package/

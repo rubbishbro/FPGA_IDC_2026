@@ -1,7 +1,7 @@
 {
   "sample_rate": 48828,
   "source_sha256": "f13bac50a3c02f48c041d83a61ede05418f10da81ae32577e73fbe60cbaf13ec",
-  "source": "/home/rubbishbro/Desktop/FPGA_IDC_2026/FFT_results/params/drums.npz",
+  "source": "python_monotor/results/params/drums.npz",
   "lfsr": {
     "mask": "0x80200003",
     "period": 4294967295,

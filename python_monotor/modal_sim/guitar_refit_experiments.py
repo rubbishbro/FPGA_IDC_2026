@@ -45,7 +45,7 @@ def patch():return P.Patch('guitar')
 def source_data(midi,dyn):
  manifest=json.loads((ROOT/'python_monotor/results/params/guitar_manifest.json').read_text())
  row=next(r for r in manifest if r['midi']==midi and r['dynamic']==dyn and r['variation']=='normal')
- path=Path(row['path'])
+ path=ROOT/row['path']
  if not path.is_file():
   # Historical extraction manifests can name another checkout. Resolve only
   # the recorded music_resources-relative path, never a different recording.

@@ -87,7 +87,9 @@ def run_instrument(name: str, limit: int = 0):
 
     # --- manifest ---
     with open(os.path.join(OUTDIR, f"{name}_manifest.json"), "w", encoding="utf-8") as fh:
-        json.dump(entries, fh, indent=2, ensure_ascii=False)
+        portable = [dict(e, path=os.path.relpath(e["path"], ROOT).replace(os.sep, "/"))
+                    for e in entries]
+        json.dump(portable, fh, indent=2, ensure_ascii=False)
 
     # --- partial tables (concatenated, ragged-aware) ---
     if notes:

@@ -52,7 +52,9 @@ def pack(instruments, table_bytes, base, capacity, control_profiles=False):
         offset = ident * table_bytes
         image[offset:offset + table_bytes] = data
         records.append(dict(instrument=ident, offset=offset, flash_address=base + offset,
-                            bytes=table_bytes, source=str(path.resolve()),
+                            bytes=table_bytes,
+                            source=path.resolve().relative_to(ROOT).as_posix()
+                            if path.resolve().is_relative_to(ROOT) else path.name,
                             source_sha256=hashlib.sha256(original).hexdigest(),
                             table_sha256=hashlib.sha256(data).hexdigest()))
     check_layout(base, capacity, len(image))

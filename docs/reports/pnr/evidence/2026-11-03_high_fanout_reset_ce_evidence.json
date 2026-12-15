@@ -526,7 +526,7 @@
     }
   ],
   "timing": {
-    "report": "/home/rubbishbro/Projects/FPGA_IDC_2026/build/pnr_20261103_mod1fix2/instrument_board/impl/pnr/instrument_board.tr",
+    "report": "build/pnr_20261103_mod1fix2/instrument_board/impl/pnr/instrument_board.tr",
     "setup_violations": 0,
     "hold_violations": 0,
     "checks": {

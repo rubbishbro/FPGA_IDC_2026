@@ -1061,7 +1061,7 @@
       "offset": 0,
       "flash_address": 8388608,
       "bytes": 131072,
-      "source": "/home/rubbishbro/Desktop/FPGA_IDC_2026/rtl/router/tools/performance/piano_eng0.bin",
+      "source": "rtl/router/tools/performance/piano_eng0.bin",
       "source_sha256": "d9cf996ecf4d719e0f602aa0f2d27da2d2716380639038b49dbe79e235d775e9",
       "table_sha256": "d9cf996ecf4d719e0f602aa0f2d27da2d2716380639038b49dbe79e235d775e9"
     },
@@ -1070,7 +1070,7 @@
       "offset": 131072,
       "flash_address": 8519680,
       "bytes": 131072,
-      "source": "/home/rubbishbro/Desktop/FPGA_IDC_2026/rtl/router/tools/performance/guitar_eng0.bin",
+      "source": "rtl/router/tools/performance/guitar_eng0.bin",
       "source_sha256": "e5cce9cbaca7ba0b14e8e746884e3b87a6faaf714394bff1dba9fc8be746ffb1",
       "table_sha256": "e5cce9cbaca7ba0b14e8e746884e3b87a6faaf714394bff1dba9fc8be746ffb1"
     },
@@ -1079,7 +1079,7 @@
       "offset": 262144,
       "flash_address": 8650752,
       "bytes": 131072,
-      "source": "/home/rubbishbro/Desktop/FPGA_IDC_2026/rtl/router/tools/performance/flute_eng1.bin",
+      "source": "rtl/router/tools/performance/flute_eng1.bin",
       "source_sha256": "72ae1511954cc88a3de306b3ca11aa385de8cdd9eb3f1258492f9c781becda7d",
       "table_sha256": "72ae1511954cc88a3de306b3ca11aa385de8cdd9eb3f1258492f9c781becda7d"
     },
@@ -1088,7 +1088,7 @@
       "offset": 393216,
       "flash_address": 8781824,
       "bytes": 131072,
-      "source": "/home/rubbishbro/Desktop/FPGA_IDC_2026/rtl/router/tools/performance/trumpet_eng1.bin",
+      "source": "rtl/router/tools/performance/trumpet_eng1.bin",
       "source_sha256": "a87bfce443dacfc1b12056f30630ab9bd07299e09f1687ce3ecae67188e7422f",
       "table_sha256": "a87bfce443dacfc1b12056f30630ab9bd07299e09f1687ce3ecae67188e7422f"
     },
@@ -1097,7 +1097,7 @@
       "offset": 524288,
       "flash_address": 8912896,
       "bytes": 131072,
-      "source": "/home/rubbishbro/Desktop/FPGA_IDC_2026/rtl/router/tools/performance/cello_eng1.bin",
+      "source": "rtl/router/tools/performance/cello_eng1.bin",
       "source_sha256": "fbebdb34a9437b22b9bc38baa2d2b76a563d1d0f4dbcb838fa736e20127f3df3",
       "table_sha256": "fbebdb34a9437b22b9bc38baa2d2b76a563d1d0f4dbcb838fa736e20127f3df3"
     },
@@ -1106,7 +1106,7 @@
       "offset": 655360,
       "flash_address": 9043968,
       "bytes": 131072,
-      "source": "/home/rubbishbro/Desktop/FPGA_IDC_2026/rtl/router/tools/performance/violin_eng1.bin",
+      "source": "rtl/router/tools/performance/violin_eng1.bin",
       "source_sha256": "8d5242481afc15c0b7e7bc2f7262ce39585a8eb524dbd4d2b9ad7a1ed7103558",
       "table_sha256": "8d5242481afc15c0b7e7bc2f7262ce39585a8eb524dbd4d2b9ad7a1ed7103558"
     },
@@ -1115,7 +1115,7 @@
       "offset": 786432,
       "flash_address": 9175040,
       "bytes": 131072,
-      "source": "/home/rubbishbro/Desktop/FPGA_IDC_2026/rtl/router/tools/performance/oboe_eng1.bin",
+      "source": "rtl/router/tools/performance/oboe_eng1.bin",
       "source_sha256": "e7b6eeeb324a15ed0d116ddeb8f8938b3997dbebf0952bf413d8529fc6003e16",
       "table_sha256": "e7b6eeeb324a15ed0d116ddeb8f8938b3997dbebf0952bf413d8529fc6003e16"
     },
@@ -1124,7 +1124,7 @@
       "offset": 917504,
       "flash_address": 9306112,
       "bytes": 131072,
-      "source": "/home/rubbishbro/Desktop/FPGA_IDC_2026/rtl/router/tools/performance/drums_eng1.bin",
+      "source": "rtl/router/tools/performance/drums_eng1.bin",
       "source_sha256": "08e44d573216f34f6a567c02f93cb0a44f5ad557c9a427b8d826f9828278bc54",
       "table_sha256": "08e44d573216f34f6a567c02f93cb0a44f5ad557c9a427b8d826f9828278bc54"
     },
@@ -1133,7 +1133,7 @@
       "offset": 1048576,
       "flash_address": 9437184,
       "bytes": 131072,
-      "source": "/home/rubbishbro/Desktop/FPGA_IDC_2026/rtl/router/tools/performance/banjo_eng1.bin",
+      "source": "rtl/router/tools/performance/banjo_eng1.bin",
       "source_sha256": "03e3f10ea5515799350c0ad60fb14eb8f151f8f8edd433b541f83a685cac56c4",
       "table_sha256": "03e3f10ea5515799350c0ad60fb14eb8f151f8f8edd433b541f83a685cac56c4"
     },
@@ -1142,7 +1142,7 @@
       "offset": 1179648,
       "flash_address": 9568256,
       "bytes": 131072,
-      "source": "/home/rubbishbro/Desktop/FPGA_IDC_2026/rtl/router/tools/performance/mandolin_eng1.bin",
+      "source": "rtl/router/tools/performance/mandolin_eng1.bin",
       "source_sha256": "18c1ea4411ad1ff8a36fcdbf9d0339dbc7d88f1db90df55314d8f56a90dedfc6",
       "table_sha256": "18c1ea4411ad1ff8a36fcdbf9d0339dbc7d88f1db90df55314d8f56a90dedfc6"
     },
@@ -1151,7 +1151,7 @@
       "offset": 1310720,
       "flash_address": 9699328,
       "bytes": 131072,
-      "source": "/home/rubbishbro/Desktop/FPGA_IDC_2026/rtl/router/tools/performance/piano_abc_eng1.bin",
+      "source": "rtl/router/tools/performance/piano_abc_eng1.bin",
       "source_sha256": "d0be5b6e03063b29624ff33f701509083bd5e85ea06cc5e989a744194cc0c876",
       "table_sha256": "d0be5b6e03063b29624ff33f701509083bd5e85ea06cc5e989a744194cc0c876"
     },
@@ -1160,7 +1160,7 @@
       "offset": 1441792,
       "flash_address": 9830400,
       "bytes": 131072,
-      "source": "/home/rubbishbro/Desktop/FPGA_IDC_2026/rtl/router/tools/performance/guitar_abc_eng1.bin",
+      "source": "rtl/router/tools/performance/guitar_abc_eng1.bin",
       "source_sha256": "aeabd442caeb28445ba7bbe3e2c3f161a3632e433e5895adf65d1c96bd414ccf",
       "table_sha256": "aeabd442caeb28445ba7bbe3e2c3f161a3632e433e5895adf65d1c96bd414ccf"
     }
@@ -22027,13 +22027,13 @@
     "rtl/router/tools/pitch_tables.json": "deaa50281d922db3407422299c1647ba5b58c594cf8e04cd849d491e7469f6eb",
     "rtl/router/tools/sustain_profiles.json": "988a0356e0c5e1152e70ff5621de8e04b4a0bf30079fc5a22ad68b4068eaea45",
     "python_monotor/modal_sim/eng1_audition.py": "8f3fd3b439c115a33ca2c77297f7eed197e97c5254458d69feb32cdeeed8bf91",
-    "python_monotor/modal_sim/guitar_refit_experiments.py": "06f3e48d1384194180568f07b1e3179416fc98cb0c801d2041a46d54aaa5c217",
+    "python_monotor/modal_sim/guitar_refit_experiments.py": "6970f4103f1fc69b5db41a120fa9115b191c80e96fc50984afb08ea5f47a5bea",
     "rtl/router/tools/sustain_resources.py": "7cb7f963bdb0c2cd0c095ebd3526609ee64f6ece1d747e34fc4abcf0eecc6979",
     "python_monotor/modal_sim/pitch_linear.py": "f2a5952b84bf1c99b325245b1a017e88bbda76da29faaffc11c4f157b0118ed8",
     "python_monotor/modal_sim/router_eng1.py": "0c8b85519a1f93460bbc46d5af22154cd4bc82e90400ded37843ad7a0c1f76ea",
     "python_monotor/modal_sim/params.py": "e1d800cc0cf4872dc96cd54636461170da217657377017f9b12d340dd024e8e7",
     "python_monotor/modal_sim/eng1_rtl.py": "029a925f4a0d9452b0deefd99e595f396c0901def76093f6433278372d40bd61",
-    "python_monotor/results/params/guitar_manifest.json": "a214c308710bf7aa3f2d009892042f72aaa1781234b732f0c3f74094e8e99220",
+    "python_monotor/results/params/guitar_manifest.json": "a3af3adce66e7acfd4f376daec9ced00fd165fbd9c19a8d80fa6a67ddf7c0046",
     "rtl/router/tools/coefficients/eng0_piano.bin": "30abd5eb2795267cd6739c70809b9fa872d11153c6347f4b5b2ae3214d1dc2a0",
     "rtl/router/tools/coefficients/eng0_guitar.bin": "a91de305f7be4cb12d040a724cb93b1bca7abac2515d685abc8ec4a4d7de8e21",
     "python_monotor/matrix_sim/piano_coeff_scaled.txt": "e17ae166b8fa1e6a17b207894b79d7ca51e5b48373a86b74379a697b97768c08",

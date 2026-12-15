@@ -73,7 +73,7 @@ def calibrate(inst: str, iters: int = 2, lo=0.6, hi=1.8, damp=0.8):
                         and e["dynamic"] == dyn), None)
             if ent is None:
                 continue
-            x = CORE.load_audio(ent["path"])
+            x = CORE.load_audio(os.path.join(paths.ROOT, ent["path"]))
             on, off = CORE.analysis_region(x, ent, SR)
             real = x[on:off].copy()
             if real.size < int(1.0 * SR):

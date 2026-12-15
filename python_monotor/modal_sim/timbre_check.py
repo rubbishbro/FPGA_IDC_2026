@@ -70,7 +70,7 @@ def analyse(inst, midi):
                   if e["midi"] == midi and e["dynamic"] in ("forte", "piano")), None)
     if entry is None:
         return None
-    x = CORE.load_audio(entry["path"])
+    x = CORE.load_audio(os.path.join(paths.ROOT, entry["path"]))
     on, off = CORE.analysis_region(x, entry, SR)
     real = x[on:off].copy()
     real /= (np.max(np.abs(real)) + 1e-30)

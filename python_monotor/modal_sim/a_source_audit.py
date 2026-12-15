@@ -18,7 +18,7 @@ def main():
  for inst in ['guitar','piano']:
   manifest=json.loads((ROOT/f'python_monotor/results/params/{inst}_manifest.json').read_text())
   source=next(r for r in manifest if r['midi']==69 and r['dynamic']=='forte')
-  path=Path(source['path']);x,fs=sf.read(path,always_2d=True);x=x[:,0]
+  path=ROOT/source['path'];x,fs=sf.read(path,always_2d=True);x=x[:,0]
   if fs!=48000:
    g=math.gcd(fs,48000);x=resample_poly(x,48000//g,fs//g)
   energy=smooth_rms(x);onset=int(np.flatnonzero(energy>.1*energy.max())[0])

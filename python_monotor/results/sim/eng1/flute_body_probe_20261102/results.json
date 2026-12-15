@@ -1,5 +1,5 @@
 {
-  "source": "/home/rubbishbro/Projects/FPGA_IDC_2026/FFT_results/sim/eng1/flute_retest_20261102/mystery_of_love_flute_eng1.wav",
+  "source": "python_monotor/results/sim/eng1/flute_retest_20261102/mystery_of_love_flute_eng1.wav",
   "method": "Body-only sensitivity, Q4.27 quantized SOS processed in float; no added noise, reverb, or excitation changes. Not RTL verification.",
   "production_flute_body": "five exact identity sections; integer bypass checked",
   "active_rms": 0.09,

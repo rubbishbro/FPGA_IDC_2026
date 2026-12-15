@@ -1,0 +1,6 @@
+# Highlight the hardware and reference models. The Python launchers in sim/
+# orchestrate regression runs and are excluded from the language breakdown.
+sim/*.py linguist-detectable=false
+# These are HDL source lists, not Fortran code.
+rtl/platform/tang_mega_138k_pro/sources.f linguist-detectable=false
+sim/*.f linguist-detectable=false
