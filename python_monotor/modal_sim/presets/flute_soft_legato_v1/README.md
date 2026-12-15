@@ -13,7 +13,7 @@
 `note_resources.json`包含所有8个音高的64条G/a1/a2及周期，不依赖重新拟合或重新提取。
 参考音频和输入夹具在`python_monotor/results/presets/flute_soft_legato_v1/`。
 
-复现（在仓库根目录、numpy/scipy/soundfile环境）：
+以下命令适用于冻结时的目录与模型版本。目录迁移后的检出请先看[历史路径说明](../../../../docs/bugs.md)，或直接[试听已保存的参考音频](../../../../docs/media/README.md)。
 
 ```bash
 python3 python_monotor/modal_sim/presets/flute_soft_legato_v1/render.py

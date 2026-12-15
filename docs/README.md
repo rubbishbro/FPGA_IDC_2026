@@ -6,7 +6,7 @@
 
 | 目标 | 从这里开始 |
 | --- | --- |
-| 听声音，比较两种引擎 | [长笛与钢琴试听](media/README.md) |
+| 听声音，比较两种引擎 | [实机演奏与音色对比](https://rubbishbro.github.io/FPGA_IDC_2026/) · [素材和复现步骤](media/README.md) |
 | 无开发板体验 MIDI 编辑器 | [安装和播放](../README.md#没有开发板也能试) · [采样演奏与键位配置](web采样演奏.md) |
 | 检查源码、构建或连接开发板 | [构建与验证](build.md) · [已知问题](bugs.md) |
 | 追踪交稿时的硬件表现 | [2026-11-04 验收快照](status.md) · [阶段报告](reports/README.md) |

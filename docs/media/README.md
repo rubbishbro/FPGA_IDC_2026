@@ -2,7 +2,7 @@
 
 ## 实机演奏
 
-[播放 29 秒演奏视频](https://raw.githubusercontent.com/rubbishbro/FPGA_IDC_2026/main/docs/media/live-demo.mp4) · [下载 MP4](live-demo.mp4)
+[播放 29 秒演奏视频](https://rubbishbro.github.io/FPGA_IDC_2026/#live) · [下载 MP4](https://raw.githubusercontent.com/rubbishbro/FPGA_IDC_2026/main/docs/media/live-demo.mp4)
 
 - **00:00–00:08**　使用自定义键位在 4×4 压力垫上弹奏吉他旋律，左侧 LCD 显示时域波形。
 - **00:08–00:29**　依次试听长笛、小号、大提琴、小提琴、双簧管、鼓组和班卓琴，观察各音色的频谱。
@@ -39,3 +39,10 @@ ffmpeg -i python_monotor/results/presets/flute_soft_legato_v1/reference.wav -map
 [编辑器截图](midi-studio.png)来自本地 MIDI Studio 的巴赫九轨示例。曲谱录入者为 Andy Vaught，来源为 [Mutopia Project 的 BWV 1047](https://www.mutopiaproject.org/ftp/BachJS/BWV1047/brandenburg_2/)。[采样演奏说明](../web采样演奏.md)记录了节选方式和录音处理流程。
 
 各目录的授权范围独立，例如[钢琴录音](../../music_resources/UprightPian/cc0.txt)、[AVL 鼓组](../../music_resources/avl-drumkits/LICENSE)、[侧栏字体](../../rtl_FFT/board/sidebar_font.LICENSE)和 [Flash 仿真模型](../../rtl/tb/router/vendor/w25q128/LICENSE)。再分发前请逐项确认授权。浏览器生成的本地采样不作为独立音源包发布。
+
+
+## 网页演示维护
+
+[在线演示](https://rubbishbro.github.io/FPGA_IDC_2026/)由独立的 `gh-pages` 分支发布。更新时，将本目录的 `index.html`、`stage.css`、`stage.js`、`peaks.js`、`stage.jpg`、`live-demo.mp4`、两段 MP3 和 `.nojekyll` 同步到该分支根目录。不要把工程录音库、测试数据或调试记录复制到网站。
+
+从本目录执行 `python3 -m http.server 8107 --bind 127.0.0.1`，用浏览器打开 <http://127.0.0.1:8107/>。检查两个视频章节、三种试听、跳转与自动停止。波形包络按各片段的峰值归一化，纵轴做平方根压缩，仅用于定位。听感比较使用音频本身的增益。

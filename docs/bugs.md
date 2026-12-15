@@ -1,6 +1,6 @@
 # 已知问题与验收范围
 
-2026-12-14 复核了公开源码 `6427d9cf` 与交稿构建 `a447e8a7` 的差异。以下两项尚未修复。本文记录源码检查结论，未重新烧录或进行硬件测试。
+2026-12-14 复核了公开源码 `6427d9cf` 与交稿构建 `a447e8a7` 的差异。以下两项硬件与仿真问题尚未修复。本文记录源码检查结论，未重新烧录或进行硬件测试。
 
 <a id="type82"></a>
 ## 有线录制可能缺少 TYPE82 事件帧
@@ -19,6 +19,10 @@
 [run_board.py](../sim/run_board.py) 从旧目录 `FFT_spectrumshow/board/` 和旧文件 `rtl/router/tools/piano_flash.mem` 复制数据，干净检出后会缺少文件。当前显示表位于 [rtl_FFT/board/](../rtl_FFT/board/)，钢琴系数保存在 [eng0_piano.bin](../rtl/router/tools/coefficients/eng0_piano.bin)，后者需要转换为逐字节的十六进制文本。
 
 此外，[整板测试台](../sim/unit/board/tb_instrument_board.sv)读取 `performance_resources.mem`，LED 模块会读取 `rtl/drivers/pad_led_tables/` 下的表。运行器尚未将这些资源放到仿真工作目录。可对照 [run_record_uart.py 的准备流程](../sim/run_record_uart.py)。暂时可独立运行[板级预检和模块测试](build.md)。
+
+## 长笛实验预设的历史路径
+
+[长笛示例](media/README.md)可直接试听。冻结的 [v1 清单](../python_monotor/modal_sim/presets/flute_soft_legato_v1/preset.json)包含迁移前的 `python/` 和 `FFT_results/` 路径及当时的模型指纹。当前目录不能直接通过其重渲染校验。复核该实验时请保留原始哈希，避免把新版模型结果当作当年的基线。
 
 ## 2026-11-04 交稿记录
 

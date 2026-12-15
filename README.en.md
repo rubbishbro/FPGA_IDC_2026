@@ -2,7 +2,7 @@
 
 🏆 **National Third Prize** · FPGA Innovation Design Track, 2026 National Collegiate Embedded Chip and System Design Competition
 
-[中文](README.md) · [Build guide](docs/build.md) · [Design documents](docs/README.md) · [Known issues](docs/bugs.md)
+[**Live demo**](https://rubbishbro.github.io/FPGA_IDC_2026/) · [Compare engines](https://rubbishbro.github.io/FPGA_IDC_2026/#listen) · [中文](README.md) · [Build guide](docs/build.md) · [Design documents](docs/README.md) · [Known issues](docs/bugs.md)
 
 A pressure pad or MIDI note starts a bank of resonators on a **Gowin Tang Mega 138K Pro**. SystemVerilog computes each audio sample on the FPGA. The LCD shows the waveform, FFT spectrum and polar view as you play.
 
@@ -10,13 +10,13 @@ Built for [Gowin’s second challenge](https://www.gowinsemi.com.cn/university/m
 
 **16 voices · 12 selectable presets · 358 pitched notes and drum entries · 50 MHz core**
 
-[![Playing the 4×4 pressure pads with a live waveform on the LCD. Open the video for sound.](docs/media/live-demo.gif)](https://raw.githubusercontent.com/rubbishbro/FPGA_IDC_2026/main/docs/media/live-demo.mp4)
+[![Playing the 4×4 pressure pads with a live waveform on the LCD. Open the video for sound.](docs/media/live-demo.gif)](https://rubbishbro.github.io/FPGA_IDC_2026/#live)
 
-**[▶ Watch the hardware demo with sound · 29 s](https://raw.githubusercontent.com/rubbishbro/FPGA_IDC_2026/main/docs/media/live-demo.mp4)** — The first eight seconds show a guitar phrase on a custom pad layout. Listen for the switch to flute, trumpet, strings and drums as the LCD changes from waveform to spectrum.
+**[▶ Watch the hardware demo with sound · 29 s](https://rubbishbro.github.io/FPGA_IDC_2026/#live)** — The first eight seconds show a guitar phrase on a custom pad layout. Listen for the switch to flute, trumpet, strings and drums as the LCD changes from waveform to spectrum.
 
 ## Try it without hardware
 
-Install Node.js 20+, npm, Python 3 and libsndfile with FLAC and MP3 support. The first command after cloning converts the bundled recordings to local WAV files. No npm packages are required.
+[Watch the performance or compare the engines](https://rubbishbro.github.io/FPGA_IDC_2026/) in a browser without installing anything. To edit and play MIDI locally, install Node.js 20+, npm, Python 3 and libsndfile with FLAC and MP3 support. The first command after cloning converts the bundled recordings to local WAV files. No npm packages are required.
 
 ```bash
 git clone --depth 1 https://github.com/rubbishbro/FPGA_IDC_2026.git

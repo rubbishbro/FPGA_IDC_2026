@@ -2,19 +2,19 @@
 
 🏆 **全国三等奖** · 2026 年全国大学生嵌入式芯片与系统设计竞赛 · FPGA 创新设计赛道
 
-[English](README.en.md) · [上板与仿真](docs/build.md) · [MIDI 编辑器](docs/web采样演奏.md) · [设计文档](docs/README.md) · [验收记录](docs/status.md)
+[**网页演示**](https://rubbishbro.github.io/FPGA_IDC_2026/) · [音色对比](https://rubbishbro.github.io/FPGA_IDC_2026/#listen) · [English](README.en.md) · [上板与仿真](docs/build.md) · [MIDI 编辑器](docs/web采样演奏.md) · [设计文档](docs/README.md) · [验收记录](docs/status.md)
 
 这件乐器为[高云赛题二](https://www.gowinsemi.com.cn/university/match2026)而设计。按下 4×4 压力垫上的不同位置选音，改变按压力度控制强弱，也可以用 MIDI 演奏。Tang Mega 138K Pro 上的 SystemVerilog 电路逐采样计算振动、衰减和混响，LCD 同步显示波形和频谱。
 
 **16 声部复音 · 12 个音色预设 · 358 个音高与鼓件资源 · 50 MHz 核心时钟**
 
-[![双手演奏压力垫，左侧 LCD 实时显示吉他波形。点击观看有声实机演示](docs/media/live-demo.gif)](https://raw.githubusercontent.com/rubbishbro/FPGA_IDC_2026/main/docs/media/live-demo.mp4)
+[![双手演奏压力垫，左侧 LCD 实时显示吉他波形。点击观看有声实机演示](docs/media/live-demo.gif)](https://rubbishbro.github.io/FPGA_IDC_2026/#live)
 
-**[▶ 实机演奏 · 29 秒原声](https://raw.githubusercontent.com/rubbishbro/FPGA_IDC_2026/main/docs/media/live-demo.mp4)**　前 8 秒用自定义键位弹奏吉他旋律，随后切换长笛、小号、弦乐和鼓组。左侧 LCD 从时域波形切换到频谱。
+**[▶ 实机演奏 · 29 秒原声](https://rubbishbro.github.io/FPGA_IDC_2026/#live)**　前 8 秒用自定义键位弹奏吉他旋律，随后切换长笛、小号、弦乐和鼓组。左侧 LCD 从时域波形切换到频谱。
 
 ## 没有开发板也能试
 
-准备 Node.js 20+、npm、Python 3 和支持 MP3、FLAC 的 libsndfile。浏览器试听用的 WAV 由仓库内的录音生成，首次运行需要执行 `build:samples`。前端无需安装 npm 依赖。
+只想听演奏可直接[打开网页](https://rubbishbro.github.io/FPGA_IDC_2026/)。要自己编辑和播放 MIDI，准备 Node.js 20+、npm、Python 3 和支持 MP3、FLAC 的 libsndfile。浏览器试听用的 WAV 由仓库内的录音生成，首次运行需要执行 `build:samples`。前端无需安装 npm 依赖。
 
 ```bash
 git clone --depth 1 https://github.com/rubbishbro/FPGA_IDC_2026.git

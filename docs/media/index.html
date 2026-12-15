@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FPGA 模态合成电子乐器 · 现场演奏与音色对比</title>
+<meta name="description" content="通过 4×4 压力键盘实时演奏 16 声部的 FPGA 合成器。观看实机视频，比较矩阵与二阶递推两种合成算法。">
+<meta property="og:image" content="https://rubbishbro.github.io/FPGA_IDC_2026/stage.jpg">
+<link rel="stylesheet" href="stage.css">
+<script defer src="peaks.js"></script><script defer src="stage.js"></script>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#top" aria-label="返回顶部"><svg width="36" height="32" viewBox="0 0 36 32" fill="none" stroke="currentColor" stroke-width="4"><path d="M2 12v8M10 5v22M18 0v32M26 8v16M34 12v8"/></svg>MODAL <span>/ FPGA</span></a>
+<nav><a href="#live">实机演奏</a><a href="#listen">音色对比</a><a href="#system">系统设计</a></nav>
+<a class="repo" href="https://github.com/rubbishbro/FPGA_IDC_2026">GitHub ↗</a>
+</div></header>
+<main id="top">
+<section id="live" class="wrap hero">
+<div class="intro">
+<div class="award"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3h12v5a6 6 0 0 1-12 0zM6 5H2q0 7 6 7m10-7h4q0 7-6 7m-4 2v6m-5 0h10"/></svg> 全国三等奖 <span>2026 · FPGA 创新设计赛道</span></div>
+<h1><span>FPGA</span> 模态合成<br>电子乐器<span class="dot"></span></h1>
+<p>按下压力垫，听一根弦如何起振、衰减。每个采样都由 FPGA 实时计算，屏幕同步呈现波形和频谱。</p>
+<div class="actions"><button id="play"><span>▶</span> 播放实机演奏</button><a href="#listen">对比合成音色 ↓</a></div>
+</div>
+<div class="deck">
+<div class="deckhead"><span><i></i> LIVE SESSION</span><span> 4 × 4 PRESSURE PADS </span></div>
+<video aria-label="压力垫演奏吉他及管弦乐器、鼓组" controls playsinline preload="metadata" poster="stage.jpg" src="live-demo.mp4"></video>
+<div class="chapters"><button data-cue="0">00:00　双手演奏</button><button data-cue="7.75">00:08　音色切换</button><a href="live-demo.mp4" download>下载 MP4 ↓</a></div>
+</div>
+</section>
+<div class="wrap specs">
+<div><b>16</b><span>声部复音</span></div><div><b>12</b><span>音色预设</span></div><div><b>358</b><span>音高与鼓件资源</span></div><div><b>50<small> MHz</small></b><span>核心时钟</span></div>
+</div>
+<section class="wrap block" id="listen">
+<div class="lead"><div class="eyebrow">01　/　SOUND LAB</div><h2>听见算法的差别</h2>
+<p>同一个钢琴音，切换 A 和 B，对比敲击瞬间与松键后的余音。两版沿用相同的激励、包络、琴体滤波和增益。</p>
+<a class="textlink" href="https://github.com/rubbishbro/FPGA_IDC_2026/blob/main/docs/media/README.md">查看离线渲染方法 ↗</a></div>
+<div class="lab">
+<div class="tabs" role="group" aria-label="选择离线试听片段"><button aria-pressed="true">A · 钢琴</button><button aria-pressed="false">B · 钢琴</button><button aria-pressed="false">长笛连奏</button></div>
+<div class="scope">
+<div class="caption"><strong id="engine">ENG0 / 矩阵参考</strong><span>48 kHz　·　离线仿真</span></div>
+<div class="wave"><div id="bars" aria-hidden="true"></div><input type="range" min="0" max="5000" value="0" aria-label="试听进度"></div>
+<div class="transport"><button id="audition">▶　试听</button><span id="time">0.0 / 5.0 s</span><a id="audiofile" href="piano-ab.mp3" download>下载钢琴 A/B ↓</a></div>
+</div>
+<p id="note" aria-live="polite">MIDI 70 · 用 64 个振动模态的浮点矩阵模型计算琴弦运动。</p>
+<audio preload="none" src="piano-ab.mp3"></audio>
+</div>
+</section>
+<section id="system" class="wrap block">
+<div class="lead"><div class="eyebrow">02　/　SIGNAL PATH</div><h2>一个音符的旅程</h2><p>在 Tang Mega 138K Pro 上，16 个声部共享当前音色。Flash 提供振动参数，两个合成引擎按音色分工。</p>
+<a href="https://github.com/rubbishbro/FPGA_IDC_2026/blob/main/docs/build.md" class="textlink">构建与接线说明 ↗</a></div>
+<div class="signal">
+<div><b>输入</b><span>4 × 4 压力键盘或 MIDI</span></div>
+<div><b>调度</b><span>分配声部，计算力度与激励</span></div>
+<div><b>合成</b><span>ENG0 矩阵更新 / ENG1 二阶递推</span></div>
+<div><b>混音</b><span>包络、琴体滤波、混响与声像</span></div>
+<div><b>输出</b><span>音频 → I2S / PT8211<br>显示 → LCD 波形、FFT 与极坐标</span></div>
+</div>
+</section>
+<section class="wrap record">
+<h3>交稿版本 · 2026.11.04</h3><p>97 个生产源文件，51 个端口。交稿构建的核心 Fmax 为 52.199 MHz，最差建立与保持时间余量分别为 +0.842 ns 和 +0.181 ns。板端采样率为 48.828125 kHz。</p>
+<p>验收对应 <a href="https://github.com/rubbishbro/FPGA_IDC_2026/blob/main/docs/status.md">a447e8a7 构建记录</a>。当前源码另有<a href="https://github.com/rubbishbro/FPGA_IDC_2026/blob/main/docs/bugs.md">录制回传及整板仿真注意事项</a>。</p>
+</section>
+</main>
+<footer class="wrap"><a href="https://github.com/rubbishbro">rubbishbro ↗</a><a href="https://www.gowinsemi.com.cn/university/match2026">2026 全国大学生嵌入式芯片与系统设计竞赛 · 高云赛题 ↗</a></footer>
+</body></html>
